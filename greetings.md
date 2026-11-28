@@ -2,8 +2,7 @@ Welcome to the PCCoding wiki!
 to install execute 
 this 
 
-```
-
+```Python
 import os, zipfile
 base="/mnt/data/PCCoding-1.0.1"
 os.makedirs(base,exist_ok=True)
@@ -180,7 +179,7 @@ print(zip_path)
 
 or if wanna an economic version
  
-```
+```Python And HTML
 import os, zipfile, textwrap
 base="/mnt/data/PCCoding-Web"
 os.makedirs(base,exist_ok=True)
